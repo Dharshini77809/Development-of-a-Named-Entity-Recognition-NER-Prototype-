@@ -1,5 +1,5 @@
 ### Development of a Named Entity Recognition (NER) Prototype Using a Fine-Tuned BART Model and Gradio Framework
-## Date: 01-09-2026
+## Date: 01-12-2026
 ### AIM:
    To design and develop a prototype application for Named Entity Recognition (NER) by leveraging a fine-tuned BART model and deploying the application using the Gradio framework for user interaction and evaluation.
 
@@ -116,9 +116,10 @@ demo = gr.Interface(
     allow_flagging="never",
     examples=[
         "My name is Andrew and I live in California",
-        "My name is Poli and I work at HuggingFace"
+        "My name is Priyadharshini and I work at HuggingFace"
     ]
 )
 
 demo.launch(server_port=int(os.environ.get('PORT3', 7860)))
 ```
+### OUTPUT
