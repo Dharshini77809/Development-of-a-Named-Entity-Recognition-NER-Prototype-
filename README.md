@@ -25,6 +25,8 @@ STEP 5:
 Launch the Gradio application locally or on a web interface for testing and demonstration purposes.
 
 ## PROGRAM
+ ## Name: Priyadharshini S
+ ## Register number: 212225230218
 ```
 import os
 import io
@@ -123,3 +125,8 @@ demo = gr.Interface(
 demo.launch(server_port=int(os.environ.get('PORT3', 7860)))
 ```
 ### OUTPUT
+<img width="1816" height="866" alt="Modern NER Entity Detection Dashboard" src="https://github.com/user-attachments/assets/8d084408-312a-4c8e-b8cf-da8faa1d676c" />
+
+
+## RESULT
+The Named Entity Recognition (NER) prototype was successfully developed using a fine-tuned BART model and the Gradio framework. The system identifies and extracts important entities such as Person (PER), Organization (ORG), Location (LOC), and Miscellaneous (MISC) from the given text. The Gradio interface allows users to enter text and view the detected entities with different color highlights. Thus, the prototype provides a simple and user-friendly approach to automatic Named Entity Recognition.
